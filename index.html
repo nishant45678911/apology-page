@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I'm Sorry</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #fbd3e9, #bb377d); /* Romantic gradient */
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 1.4rem;
+      max-width: 650px;
+      line-height: 1.6;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .heart {
+      font-size: 3rem;
+      animation: beat 1s infinite;
+      margin-top: 20px;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 12px 24px;
+      font-size: 1.2rem;
+      background-color: #fff;
+      color: #bb377d;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      background-color: #f8bbd0;
+      color: #880e4f;
+    }
+
+    @keyframes beat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.2);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>I'm Sorry 😔</h1>
+  <p>
+    Mainne jo bhi kiya, uske liye dil se maafi chahta hoon.<br>
+    Yr mera sach mein esa koi intention nhi tha tere ko hurt krne ka,<br>
+    pr mere se galti ho gyi please maaf krde.<br>
+    I don't want to lose u yr, I really love u my babe 💔<br>
+    Tu hee hai meri life, jo mere ko jhelti hai, pyaar karti hai.<br>
+    Mere ko tu hee chahiye, aur mujhe teri fiker hai.<br>
+    Please samajhne ki koshish karo... I’m really sorry my babe.
+  </p>
+
+  <div class="heart">❤️</div>
+
+  <button onclick="thankYou()">Maaf Kiya? 🙏</button>
+
+  <script>
+    function thankYou() {
+      alert("Thank you jaan ❤️ I’ll never hurt you again.");
+    }
+  </script>
+</body>
+</html>
